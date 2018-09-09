@@ -32,6 +32,8 @@ from __future__ import print_function
 
 # pylint: disable=invalid-name, too-many-locals, too-many-arguments, no-member
 
+import utils.transport
+import utils.session
 import os
 import importlib
 import numpy as np

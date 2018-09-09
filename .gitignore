@@ -83,7 +83,6 @@ celerybeat-schedule
 *.sage.py
 
 # dotenv
-.env
 
 # virtualenv
 .venv
@@ -206,7 +205,6 @@ flycheck_*.el
 
 # Editors
 .idea
-.vscode
 
 docs/_build
 
@@ -247,3 +245,5 @@ simple-examples.tgz
 /examples/transformer/data/
 /examples/transformer/temp/
 /examples/transformer/outputs/
+config.bat
+node_modules
